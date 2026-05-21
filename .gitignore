@@ -1,0 +1,38 @@
+# === 运行时数据 ===
+chord_storage/
+dedup_index/
+dedup_manifest/
+node_modules/
+
+# === 后端 ===
+back/build/
+back/.gradle/
+back/startup*.log
+back/backend.log
+
+# === 前端 ===
+PC_front/node_modules/
+PC_front/dist/
+PC_front/.playwright-cli/
+PC_front/cas-server.log
+
+# === Java ===
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+
+# === 论文/PDF ===
+*.pdf
+
+# === 备份快照 ===
+chord-integration/
+
+# === 临时文件 ===
+*.log
+*.tmp
+*.swp
